@@ -1,0 +1,32 @@
+# Archivos temporales del sistema / editor
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Subidas, cachés y carpetas generadas durante las pruebas
+/uploads/
+/tmp/
+/cache/
+/.cache/
+/public/img/upload_*
+/public/img/tmp_*
+
+# Configuración local con credenciales reales (nunca subir)
+.env
+.env.*
+!.env.example
+config/config.local.php
+config/*.local.php
+*.local.php
+
+# Logs y respaldos
+*.log
+*.sql.gz
+
+# El esquema canónico SÍ se entrega
+!esquema.sql
+!database/esquema.sql
